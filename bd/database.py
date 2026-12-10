@@ -4,8 +4,7 @@ from sqlalchemy.orm.session import sessionmaker
 from sqlalchemy.ext.declarative import declarative_base
 
 DEFAULT_POSTGRES_URL = (
-    "postgresql://dbpelicula_2uvo_user:oCNvbWKpV89Si0UanWshGr2VEtUYtgbL"
-    "@dpg-dcbkbckipgvc73b2f7jg-a/dbpelicula_2uvo"
+"postgresql://neybd_user:eePTjiNK0wxlDlzYx7HAGXWtNbHcK56T@dpg-dcdddul9el5s73egcub0-a/neybd"
 )
 
 databaseUrl = os.getenv("DATABASE_URL", DEFAULT_POSTGRES_URL)
